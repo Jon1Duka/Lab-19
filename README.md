@@ -1,1 +1,1 @@
-# Lab-19
+Kam ndërtuar një sistem të thjeshtë regjistrimi kursesh për “TIK Academy – Tiranë”, duke përdorur vetëm objekte në memorie pa databazë apo file IO. Kam përdorur: Komandën class dhe object = ClassName(...) Atribute dhe metoda të definuara me self brenda metodave si init dhe str Validim të të dhënave me if dhe raise ValueError(...) për kontrollin e inputeve Lista për ruajtje të objekteve si self.students = [], self.courses = [], self.enrollments = [] Printime të lexueshme me metodën str si print(student) ose print(course)
